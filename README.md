@@ -82,4 +82,8 @@ Thanks to everyone who has [contributed](https://github.com/Stardust-and-Space/s
 
 <br>
 
-[![Contributors](https://contrib.rocks/image?repo=Stardust-and-Space/stardustlab)](https://github.com/Stardust-and-Space/stardustlab/graphs/contributors)
+<a href="https://github.com/AliAhmad1101"><img src="https://images.weserv.nl/?url=github.com/AliAhmad1101.png&w=64&h=64&fit=cover&mask=circle" width="64" height="64" alt="AliAhmad1101"></a>
+<a href="https://github.com/comsicplaygroundhq"><img src="https://images.weserv.nl/?url=github.com/comsicplaygroundhq.png&w=64&h=64&fit=cover&mask=circle" width="64" height="64" alt="comsicplaygroundhq"></a>
+<a href="https://github.com/CodeCrafter-12"><img src="https://images.weserv.nl/?url=github.com/CodeCrafter-12.png&w=64&h=64&fit=cover&mask=circle" width="64" height="64" alt="CodeCrafter-12"></a>
+<a href="https://github.com/sundaysyntax1"><img src="https://images.weserv.nl/?url=github.com/sundaysyntax1.png&w=64&h=64&fit=cover&mask=circle" width="64" height="64" alt="sundaysyntax1"></a>
+
